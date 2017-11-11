@@ -1,0 +1,1 @@
+https://nethackwiki.com/wiki/FIQhack
